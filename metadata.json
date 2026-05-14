@@ -1,0 +1,5 @@
+{
+  "name": "QA Selector Compass",
+  "description": "A DevTools extension to inspect elements and generate robust selectors (CSS, XPath, Playwright) for automation testing.",
+  "requestFramePermissions": []
+}
